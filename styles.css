@@ -9,7 +9,7 @@ body{margin:0;min-height:100vh;padding:24px 15px 36px;background:radial-gradient
 .page{width:min(100%,510px);margin:0 auto}
 .brands{display:flex;align-items:center;justify-content:center;gap:28px;min-height:126px;margin:0 auto 10px;padding:8px 12px}
 .logo{display:block;object-fit:contain;max-width:46%;height:116px}
-.logo-lucia{width:160px}.logo-frosty{width:220px;max-width:56%;transform:scale(1.4);transform-origin:center}
+.logo-lucia{width:160px}.logo-frosty{width:240px;max-width:60%;transform:scale(1.55);transform-origin:center}
 .brand-divider{height:62px;width:1px;background:#e7bdc5}
 .hero{text-align:center;padding:12px 8px 23px}
 .eyebrow,.section-kicker{font-size:10px;font-weight:800;letter-spacing:1.7px;color:#a65c69}
