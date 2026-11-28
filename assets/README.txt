@@ -1,0 +1,1 @@
+Pasta de imagens da landing page. Arquivos esperados: logo-lucia.png e logo-frosty.png.
