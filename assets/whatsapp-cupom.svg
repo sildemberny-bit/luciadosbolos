@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#69002d"/><stop offset=".56" stop-color="#a50049"/><stop offset="1" stop-color="#65002b"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff15a"/><stop offset=".55" stop-color="#ffc400"/><stop offset="1" stop-color="#ff8a00"/></linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feGaussianBlur in="SourceAlpha" stdDeviation="9"/><feOffset dy="7"/><feComponentTransfer><feFuncA type="linear" slope=".3"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="630" rx="34" fill="url(#bg)"/>
+<path d="M0 0H390C275 105 182 145 0 170Z" fill="#ff7a00" opacity=".95"/>
+<path d="M1200 630H810c130-105 225-145 390-170Z" fill="#ff6b00" opacity=".95"/>
+<path d="M0 515C190 590 340 600 520 630H0Z" fill="#ff9b00" opacity=".55"/>
+<circle cx="1030" cy="95" r="180" fill="#d00058" opacity=".45"/>
+<rect x="30" y="30" width="1140" height="570" rx="26" fill="none" stroke="#fff4e8" stroke-width="3" stroke-dasharray="13 12" opacity=".9"/>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+  <text x="600" y="118" fill="#fff4e8" font-size="32" font-weight="700" letter-spacing="4">LÚCIA DOS BOLOS  ×  FROSTY</text>
+  <text x="600" y="270" fill="url(#gold)" font-size="94" font-weight="900" letter-spacing="-2" filter="url(#shadow)">SEU CUPOM</text>
+  <text x="600" y="365" fill="#ffffff" font-size="88" font-weight="900" letter-spacing="-1" filter="url(#shadow)">ESPECIAL</text>
+  <rect x="350" y="420" width="500" height="105" rx="52" fill="url(#gold)" filter="url(#shadow)"/>
+  <text x="600" y="490" fill="#65002b" font-size="48" font-weight="900">20% DE DESCONTO</text>
+  <text x="600" y="570" fill="#fff4e8" font-size="27" font-weight="600" letter-spacing="1">PALETA FROSTY POR R$ 8,00</text>
+</g>
+</svg>
