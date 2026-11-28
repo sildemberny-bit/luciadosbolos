@@ -1,11 +1,53 @@
-:root{--pink:#f6cbd3;--pink-deep:#e97987;--wine:#693c46;--green:#00b51a;--ink:#392d31;--muted:#78666b;--cream:#fffaf8}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:linear-gradient(145deg,#fff8f6 0%,#fce8eb 52%,#f8d9df 100%);color:var(--ink);font-family:"DM Sans",sans-serif;min-height:100vh;padding:26px 16px}
-.page{width:min(100%,520px);margin:0 auto}.brands{display:flex;align-items:center;justify-content:center;gap:15px;margin:0 auto 25px}.logo-lucia{width:112px;height:112px;object-fit:contain}.logo-frosty{width:132px;height:112px;object-fit:contain}.brand-x{font-size:25px;color:#b57a83;font-weight:400}
-.hero{text-align:center;padding:14px 8px 22px}.eyebrow,.section-kicker{font-size:10px;font-weight:800;letter-spacing:2px;color:#a75f6b}.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#fff8f7;border:1px solid #f1c5cc;border-radius:30px;padding:9px 13px}.eyebrow span{width:7px;height:7px;border-radius:50%;background:var(--green)}
-h1{font-family:"Playfair Display",serif;font-size:clamp(37px,10vw,54px);line-height:1.04;letter-spacing:-1.6px;margin:20px 0 12px;color:#633c45}h1 em{color:#dc6979;font-style:normal}.intro{font-size:15px;line-height:1.6;color:var(--muted);max-width:360px;margin:0 auto 22px}
-.price-card{display:flex;align-items:center;justify-content:center;gap:20px;background:#fff;border:1px solid #f3d7dc;border-radius:22px;padding:18px 20px;max-width:350px;margin:0 auto;box-shadow:0 12px 30px #8b4e5912}.discount{display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--pink-deep);color:#fff;width:88px;height:88px;border-radius:50%;font-size:27px;font-weight:800;line-height:1}.discount small{font-size:12px;letter-spacing:2px;margin-top:5px}.prices{display:flex;flex-direction:column;align-items:flex-start}.old-price{text-decoration:line-through;color:#a99a9d;font-size:13px}.prices strong{font-size:48px;line-height:1.05;color:#673e47;letter-spacing:-2px}.prices strong small{font-size:27px}.saving{font-size:11px;color:#168b39;font-weight:700;margin-top:3px}
-.coupon{background:#fff;border-radius:22px;padding:22px;margin:10px 0 22px;box-shadow:0 14px 36px #8b4e5914;border:1px solid #f2d9dd;position:relative}.coupon:before,.coupon:after{content:"";position:absolute;top:72%;width:18px;height:18px;border-radius:50%;background:#fbe9ec}.coupon:before{left:-9px}.coupon:after{right:-9px}.coupon-top{display:flex;align-items:center;gap:12px;padding-bottom:16px;border-bottom:1px dashed #e9c7ce}.ticket-icon{display:grid;place-items:center;width:39px;height:39px;border-radius:12px;background:#fbe7ea;color:#d76d7c;font-size:21px}.section-kicker{margin:0 0 5px}.coupon h2,.visit h2{font-family:"Playfair Display",serif;font-size:22px;margin:0;color:#633c45}.coupon-body{display:flex;gap:15px;align-items:center;padding:18px 0}.coupon-stamp{flex:0 0 65px;height:65px;border:2px solid #e77e8b;border-radius:14px;display:grid;place-content:center;text-align:center;color:#d66575;font-size:22px;font-weight:800;line-height:1}.coupon-stamp small{font-size:9px;letter-spacing:1px}.coupon-copy strong{font-size:14px}.coupon-copy p{font-size:12px;line-height:1.55;color:var(--muted);margin:5px 0 0}.coupon-rule{background:#fff6f4;border-radius:10px;padding:10px 12px;color:#87666d;font-size:10px;line-height:1.5}
-.visit{text-align:center;padding:8px 5px 20px}.visit h2{font-size:27px;margin:8px 0}.visit>p:not(.section-kicker){font-size:13px;line-height:1.6;color:var(--muted);max-width:390px;margin:0 auto 17px}.maps-button{display:flex;align-items:center;gap:12px;text-align:left;text-decoration:none;background:var(--green);color:#fff;border-radius:15px;padding:15px 17px;box-shadow:0 8px 18px #00a91b35;transition:transform .18s,box-shadow .18s}.maps-button:hover{transform:translateY(-2px);box-shadow:0 11px 22px #00a91b45}.pin{display:grid;place-items:center;background:#ffffff27;border-radius:11px;width:42px;height:42px;font-size:23px}.maps-button strong{display:block;font-size:15px}.maps-button small{display:block;font-size:10px;opacity:.9;margin-top:3px}.arrow{margin-left:auto;font-size:23px}
-footer{text-align:center;border-top:1px solid #edcbd1;padding:17px 5px 8px;color:#8d747a}footer p{font-size:11px;margin:0 0 5px}footer strong{color:#68424a}footer small{font-size:10px}
-@media(min-width:600px){body{padding:42px 20px}.brands{margin-bottom:30px}.hero{padding-bottom:28px}.coupon{padding:25px 27px}.visit{padding-top:12px}}
-@media print{body{background:#fff;padding:0}.page{max-width:100%;padding:12px}.maps-button{display:none}.coupon,.price-card{box-shadow:none}}
+:root{
+  --pink:#f7cbd2;--pink-strong:#e97886;--pink-light:#fff1f3;
+  --wine:#713c49;--wine-dark:#542b36;--green:#08a927;
+  --ink:#3e3034;--muted:#796970;--paper:#fffdfc;--gold:#f6c95b;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;padding:24px 15px 36px;background:radial-gradient(circle at 10% 0%,#fff 0,#fff7f7 34%,#f8e1e5 100%);color:var(--ink);font-family:"DM Sans",sans-serif}
+.page{width:min(100%,510px);margin:0 auto}
+.brands{display:flex;align-items:center;justify-content:center;gap:24px;min-height:104px;margin:0 auto 18px;padding:8px 18px}
+.logo{display:block;object-fit:contain;max-width:44%;height:88px}
+.logo-lucia{width:112px}.logo-frosty{width:145px}
+.brand-divider{height:48px;width:1px;background:#e7bdc5}
+.hero{text-align:center;padding:12px 8px 23px}
+.eyebrow,.section-kicker{font-size:10px;font-weight:800;letter-spacing:1.7px;color:#a65c69}
+.eyebrow{display:inline-block;margin:0;padding:8px 13px;border-radius:30px;background:#fff;border:1px solid #f0cbd1}
+h1{font-family:"Playfair Display",serif;font-size:clamp(48px,12vw,66px);line-height:.94;letter-spacing:-2px;margin:17px 0 12px;color:var(--wine-dark)}
+h1 em{font-style:normal;color:var(--pink-strong)}
+.intro{max-width:355px;margin:0 auto 20px;color:var(--muted);font-size:14px;line-height:1.6}
+.offer-card{display:flex;align-items:center;justify-content:center;gap:22px;max-width:350px;margin:0 auto;padding:17px 22px;background:var(--paper);border:1px solid #f0d8dc;border-radius:22px;box-shadow:0 12px 28px #78465312}
+.discount{width:94px;height:94px;flex:0 0 94px;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;align-content:center;border-radius:50%;background:var(--pink-strong);color:#fff;font-size:39px;font-weight:800;line-height:1}
+.discount span{font-size:22px}.discount small{display:block;width:100%;margin-top:5px;font-size:9px;letter-spacing:1px}
+.prices{display:flex;flex-direction:column;align-items:flex-start}
+.old-price{font-size:13px;color:#a7959a;text-decoration:line-through}
+.prices strong{font-size:43px;line-height:1.1;letter-spacing:-1.8px;color:var(--wine)}
+.saving{font-size:11px;font-weight:700;color:#168b39;margin-top:4px}
+.coupon{position:relative;margin:0 0 23px;padding:22px;background:#fff;border:1px solid #f0d8dc;border-radius:20px;box-shadow:0 12px 30px #78465310}
+.coupon-heading{display:flex;align-items:center;gap:12px;padding-bottom:16px;border-bottom:1px dashed #e8c4cb}
+.coupon-icon{display:grid;place-items:center;flex:0 0 42px;height:42px;border-radius:13px;background:var(--pink-light);color:var(--pink-strong);font-size:25px;font-weight:800}
+.section-kicker{margin:0 0 5px}
+.coupon h2,.visit h2{font-family:"Playfair Display",serif;color:var(--wine);font-size:21px;line-height:1.2;margin:0}
+.coupon-detail{display:flex;align-items:center;gap:15px;padding:17px 0 13px}
+.one-unit{display:grid;place-content:center;flex:0 0 62px;height:62px;border:2px solid var(--pink-strong);border-radius:15px;text-align:center;color:var(--pink-strong);font-size:25px;font-weight:800;line-height:1}
+.one-unit small{font-size:9px;letter-spacing:1px}
+.coupon-detail p{margin:0;color:var(--muted);font-size:13px;line-height:1.55}
+.coupon-detail strong{color:var(--wine)}
+.validity{margin:0 0 10px;padding:10px 12px;border-radius:10px;background:#fff4e8;color:#76533d;font-size:12px;text-align:center}
+.fine-print{margin:0;color:#8a777d;font-size:10px;line-height:1.55;text-align:center}
+.visit{text-align:center;padding:4px 5px 22px}
+.visit h2{font-size:27px;margin:8px 0}
+.visit>p:not(.section-kicker){max-width:390px;margin:0 auto 17px;color:var(--muted);font-size:13px;line-height:1.6}
+.maps-button{display:flex;align-items:center;gap:12px;padding:15px 17px;border-radius:15px;background:var(--green);color:#fff;text-decoration:none;text-align:left;box-shadow:0 8px 18px #08a92730;transition:transform .18s,box-shadow .18s}
+.maps-button:hover{transform:translateY(-2px);box-shadow:0 11px 22px #08a92740}
+.map-icon{display:grid;place-items:center;width:43px;height:43px;border-radius:12px;background:#ffffff26;font-size:27px}
+.button-copy{display:block}.button-copy strong{display:block;font-size:15px;letter-spacing:.4px}.button-copy small{display:block;margin-top:3px;font-size:10px;opacity:.92}
+.button-arrow{margin-left:auto;font-size:24px}
+address{margin-top:13px;color:var(--muted);font-size:11px;font-style:normal;line-height:1.5}
+footer{padding:17px 5px 8px;border-top:1px solid #edcbd1;text-align:center;color:#8d747a}
+footer p{margin:0 0 5px;font-size:12px;font-weight:700;color:var(--wine)}
+footer p span{padding:0 5px;color:var(--pink-strong)}
+footer small{font-size:10px}
+@media(min-width:600px){body{padding:34px 20px 44px}.brands{margin-bottom:24px}.hero{padding-bottom:28px}.coupon{padding:25px 27px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto;transition:none!important}}
