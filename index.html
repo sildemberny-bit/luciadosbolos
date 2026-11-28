@@ -47,9 +47,9 @@
       <p class="section-kicker">AGORA É SÓ VIR À LOJA</p>
       <h2>Sua paleta está esperando por você!</h2>
       <p>Venha até a Lúcia dos Bolos e apresente o cupom de papel no momento da compra.</p>
-      <a class="maps-button" href="https://www.google.com/maps/dir/?api=1&destination=Rua%20Maia%20Alarcon%2C%20797%2C%20Centro%2C%20Tabuleiro%20do%20Norte%2C%20CE%2C%20Brazil" target="_blank" rel="noopener noreferrer" aria-label="Traçar rota até a Lúcia dos Bolos no Google Maps">
+      <a class="maps-button" href="https://www.google.com/maps/dir/?api=1&destination=Rua%20Maia%20Alarcon%2C%20797%2C%20Centro%2C%20Tabuleiro%20do%20Norte%2C%20CE%2C%20Brazil" target="_blank" rel="noopener noreferrer" aria-label="Abrir rota até a Lúcia dos Bolos no aplicativo de mapas">
         <span class="map-icon" aria-hidden="true">⌖</span>
-        <span class="button-copy"><strong>COMO CHEGAR</strong><small>Traçar rota no Google Maps</small></span>
+        <span class="button-copy"><strong>COMO CHEGAR</strong><small id="map-link-label">Abrir rota no mapa</small></span>
         <span class="button-arrow" aria-hidden="true">→</span>
       </a>
       <address>Rua Maia Alarcon, 797 — Centro<br>Tabuleiro do Norte – CE</address>
@@ -60,5 +60,28 @@
       <small>Não esqueça de trazer seu cupom físico para garantir o desconto.</small>
     </footer>
   </main>
+  <script>
+    (() => {
+      const link = document.querySelector('.maps-button');
+      const label = document.getElementById('map-link-label');
+      if (!link || !label) return;
+
+      const destination = 'Rua Maia Alarcon, 797, Centro, Tabuleiro do Norte, CE, Brazil';
+      const encodedDestination = encodeURIComponent(destination);
+      const userAgent = navigator.userAgent || '';
+      const isAppleMobile = /iPhone|iPad|iPod/i.test(userAgent) ||
+        (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+
+      if (isAppleMobile) {
+        link.href = 'https://maps.apple.com/?daddr=' + encodedDestination + '&dirflg=d';
+        label.textContent = 'Abrir rota no Apple Mapas';
+        link.setAttribute('aria-label', 'Abrir rota até a Lúcia dos Bolos no Apple Mapas');
+      } else {
+        link.href = 'https://www.google.com/maps/dir/?api=1&destination=' + encodedDestination;
+        label.textContent = 'Abrir rota no Google Maps';
+        link.setAttribute('aria-label', 'Abrir rota até a Lúcia dos Bolos no Google Maps');
+      }
+    })();
+  </script>
 </body>
 </html>
