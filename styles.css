@@ -7,10 +7,10 @@
 html{scroll-behavior:smooth}
 body{margin:0;min-height:100vh;padding:24px 15px 36px;background:radial-gradient(circle at 10% 0%,#fff 0,#fff7f7 34%,#f8e1e5 100%);color:var(--ink);font-family:"DM Sans",sans-serif}
 .page{width:min(100%,510px);margin:0 auto}
-.brands{display:flex;align-items:center;justify-content:center;gap:24px;min-height:104px;margin:0 auto 18px;padding:8px 18px}
-.logo{display:block;object-fit:contain;max-width:44%;height:88px}
-.logo-lucia{width:112px}.logo-frosty{width:145px}
-.brand-divider{height:48px;width:1px;background:#e7bdc5}
+.brands{display:flex;align-items:center;justify-content:center;gap:28px;min-height:126px;margin:0 auto 10px;padding:8px 12px}
+.logo{display:block;object-fit:contain;max-width:46%;height:116px}
+.logo-lucia{width:160px}.logo-frosty{width:190px}
+.brand-divider{height:62px;width:1px;background:#e7bdc5}
 .hero{text-align:center;padding:12px 8px 23px}
 .eyebrow,.section-kicker{font-size:10px;font-weight:800;letter-spacing:1.7px;color:#a65c69}
 .eyebrow{display:inline-block;margin:0;padding:8px 13px;border-radius:30px;background:#fff;border:1px solid #f0cbd1}
@@ -36,6 +36,9 @@ h1 em{font-style:normal;color:var(--pink-strong)}
 .coupon-detail strong{color:var(--wine)}
 .validity{margin:0 0 10px;padding:10px 12px;border-radius:10px;background:#fff4e8;color:#76533d;font-size:12px;text-align:center}
 .fine-print{margin:0;color:#8a777d;font-size:10px;line-height:1.55;text-align:center}
+.print-button{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;margin-top:17px;padding:13px 16px;border:0;border-radius:12px;background:var(--wine);color:#fff;font:800 12px "DM Sans",sans-serif;letter-spacing:.8px;cursor:pointer;transition:background .18s,transform .18s}
+.print-button:hover{background:var(--wine-dark);transform:translateY(-1px)}
+.print-button span{font-size:18px;line-height:1}
 .visit{text-align:center;padding:4px 5px 22px}
 .visit h2{font-size:27px;margin:8px 0}
 .visit>p:not(.section-kicker){max-width:390px;margin:0 auto 17px;color:var(--muted);font-size:13px;line-height:1.6}
@@ -49,5 +52,16 @@ footer{padding:17px 5px 8px;border-top:1px solid #edcbd1;text-align:center;color
 footer p{margin:0 0 5px;font-size:12px;font-weight:700;color:var(--wine)}
 footer p span{padding:0 5px;color:var(--pink-strong)}
 footer small{font-size:10px}
-@media(min-width:600px){body{padding:34px 20px 44px}.brands{margin-bottom:24px}.hero{padding-bottom:28px}.coupon{padding:25px 27px}}
+@media(min-width:600px){body{padding:34px 20px 44px}.brands{margin-bottom:14px}.hero{padding-bottom:28px}.coupon{padding:25px 27px}}
+@media print{
+  @page{size:auto;margin:14mm}
+  body{min-height:0;padding:0;background:#fff;color:#222}
+  .page{width:100%;max-width:520px;margin:0 auto}
+  .brands,.hero,.visit,footer,.print-button{display:none!important}
+  .coupon{margin:0;padding:28px;background:#fff;border:2px dashed #b97883;border-radius:12px;box-shadow:none;break-inside:avoid}
+  .coupon-heading{border-bottom:1px dashed #bbb}
+  .coupon h2{color:#542b36}
+  .validity{background:#f8f1e9!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .fine-print,.coupon-detail p,.validity{color:#333}
+}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto;transition:none!important}}
