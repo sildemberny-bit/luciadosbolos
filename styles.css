@@ -14,16 +14,19 @@ body{margin:0;min-height:100vh;padding:24px 15px 36px;background:radial-gradient
 .hero{text-align:center;padding:12px 8px 23px}
 .eyebrow,.section-kicker{font-size:10px;font-weight:800;letter-spacing:1.7px;color:#a65c69}
 .eyebrow{display:inline-block;margin:0;padding:8px 13px;border-radius:30px;background:#fff;border:1px solid #f0cbd1}
-h1{font-family:"Playfair Display",serif;font-size:clamp(48px,12vw,66px);line-height:.94;letter-spacing:-2px;margin:17px 0 12px;color:var(--wine-dark)}
-h1 em{font-style:normal;color:var(--pink-strong)}
+h1{display:flex;flex-direction:column;align-items:center;gap:3px;font-family:"DM Sans",sans-serif;font-size:clamp(35px,9vw,49px);line-height:1.02;letter-spacing:-1.8px;margin:17px 0 17px;color:var(--wine-dark);font-weight:900}
+h1 span{font-size:.72em;letter-spacing:3px;color:var(--wine)}
+h1 strong{font-size:1em;font-weight:900;color:var(--pink-strong)}
+h1 em{font-style:normal;font-size:.72em;letter-spacing:-.8px;color:var(--wine-dark)}
+.intro{max-width:355px;margin:0 auto 18px;color:var(--muted);font-size:14px;line-height:1.6;text-align:center}
 .intro{max-width:355px;margin:0 auto 20px;color:var(--muted);font-size:14px;line-height:1.6}
-.offer-card{display:flex;align-items:center;justify-content:center;gap:22px;max-width:350px;margin:0 auto;padding:17px 22px;background:var(--paper);border:1px solid #f0d8dc;border-radius:22px;box-shadow:0 12px 28px #78465312}
+.offer-card{display:flex;align-items:center;justify-content:center;gap:22px;max-width:350px;margin:0 auto;padding:18px 24px;background:var(--paper);border:1px solid #f0d8dc;border-radius:22px;box-shadow:0 12px 28px #78465312}
 .discount{width:94px;height:94px;flex:0 0 94px;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;align-content:center;border-radius:50%;background:var(--pink-strong);color:#fff;font-size:39px;font-weight:800;line-height:1}
 .discount span{font-size:22px}.discount small{display:block;width:100%;margin-top:5px;font-size:9px;letter-spacing:1px}
-.prices{display:flex;flex-direction:column;align-items:flex-start}
-.old-price{font-size:13px;color:#a7959a;text-decoration:line-through}
-.prices strong{font-size:43px;line-height:1.1;letter-spacing:-1.8px;color:var(--wine)}
-.saving{font-size:11px;font-weight:700;color:#168b39;margin-top:4px}
+.prices{display:flex;flex-direction:column;align-items:center}
+.old-price{font-size:14px;color:#a7959a;text-decoration:line-through}
+.prices strong{font-size:clamp(48px,12vw,56px);line-height:1.1;letter-spacing:-1.8px;color:var(--wine)}
+.saving{font-size:12px;font-weight:700;color:#168b39;margin-top:4px}
 .coupon{position:relative;margin:0 0 23px;padding:22px;background:#fff;border:1px solid #f0d8dc;border-radius:20px;box-shadow:0 12px 30px #78465310}
 .coupon-heading{display:flex;align-items:center;gap:12px;padding-bottom:16px;border-bottom:1px dashed #e8c4cb}
 .coupon-icon{display:grid;place-items:center;flex:0 0 42px;height:42px;border-radius:13px;background:var(--pink-light);color:var(--pink-strong);font-size:25px;font-weight:800}
